@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" role="img">
+  <g fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="40" y="60" width="800" height="260" rx="10" fill="#f2f2f2"/>
+    <line x1="40" y1="130" x2="840" y2="130"/>
+    <circle cx="90" cy="95" r="9"/>
+    <circle cx="210" cy="95" r="9"/>
+    <circle cx="320" cy="95" r="9"/>
+    <rect x="430" y="78" width="90" height="34"/>
+    <line x1="475" y1="78" x2="475" y2="112"/>
+    <rect x="434" y="82" width="37" height="26" fill="#333" stroke="none"/>
+    <rect x="560" y="78" width="110" height="34" stroke-dasharray="5 4" stroke="#7a7a7a"/>
+    <rect x="710" y="78" width="100" height="34" stroke-dasharray="5 4" stroke="#7a7a7a"/>
+    <line x1="200" y1="150" x2="200" y2="310" stroke="#7a7a7a" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <line x1="540" y1="150" x2="540" y2="310" stroke="#7a7a7a" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <rect x="60" y="200" width="36" height="28"/>
+    <rect x="104" y="200" width="36" height="28"/>
+    <rect x="148" y="200" width="36" height="28"/>
+    <rect x="225" y="200" width="46" height="28"/>
+    <rect x="279" y="200" width="46" height="28"/>
+    <rect x="333" y="200" width="46" height="28"/>
+    <rect x="387" y="200" width="46" height="28"/>
+    <rect x="441" y="200" width="46" height="28"/>
+    <rect x="565" y="200" width="46" height="28"/>
+    <rect x="619" y="200" width="46" height="28"/>
+    <rect x="673" y="200" width="46" height="28"/>
+    <rect x="727" y="200" width="46" height="28"/>
+    <rect x="781" y="200" width="46" height="28"/>
+  </g>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <text x="440" y="34" font-size="16" text-anchor="middle" fill="#333" font-weight="bold">PLC 主机外形与端子示意（以三菱 FX 系列为例）</text>
+    <text x="106" y="100" font-size="13" fill="#333">POWER</text>
+    <text x="226" y="100" font-size="13" fill="#333">RUN</text>
+    <text x="336" y="100" font-size="13" fill="#333">ERROR</text>
+    <text x="475" y="128" font-size="11" text-anchor="middle" fill="#7a7a7a">RUN/STOP</text>
+    <text x="615" y="100" font-size="13" text-anchor="middle" fill="#333">扩展口</text>
+    <text x="760" y="100" font-size="13" text-anchor="middle" fill="#333">编程口</text>
+    <text x="122" y="165" font-size="14" text-anchor="middle" fill="#333" font-weight="bold">电源</text>
+    <text x="356" y="165" font-size="14" text-anchor="middle" fill="#333" font-weight="bold">输入端子 X（八进制）</text>
+    <text x="696" y="165" font-size="14" text-anchor="middle" fill="#333" font-weight="bold">输出端子 Y（八进制）</text>
+    <text x="78" y="219" font-size="12" text-anchor="middle" fill="#333">L</text>
+    <text x="122" y="219" font-size="12" text-anchor="middle" fill="#333">N</text>
+    <text x="166" y="219" font-size="12" text-anchor="middle" fill="#333">PE</text>
+    <text x="248" y="219" font-size="12" text-anchor="middle" fill="#333">COM</text>
+    <text x="302" y="219" font-size="12" text-anchor="middle" fill="#333">X0</text>
+    <text x="356" y="219" font-size="12" text-anchor="middle" fill="#333">X1</text>
+    <text x="410" y="219" font-size="12" text-anchor="middle" fill="#333">X2</text>
+    <text x="464" y="219" font-size="12" text-anchor="middle" fill="#333">X3</text>
+    <text x="588" y="219" font-size="12" text-anchor="middle" fill="#333">COM</text>
+    <text x="642" y="219" font-size="12" text-anchor="middle" fill="#333">Y0</text>
+    <text x="696" y="219" font-size="12" text-anchor="middle" fill="#333">Y1</text>
+    <text x="750" y="219" font-size="12" text-anchor="middle" fill="#333">Y2</text>
+    <text x="804" y="219" font-size="12" text-anchor="middle" fill="#333">Y3</text>
+    <text x="122" y="252" font-size="11" text-anchor="middle" fill="#7a7a7a">AC 220V 或 DC 24V</text>
+    <text x="356" y="252" font-size="11" text-anchor="middle" fill="#7a7a7a">接按钮 / 行程开关 / 传感器</text>
+    <text x="696" y="252" font-size="11" text-anchor="middle" fill="#7a7a7a">驱动接触器 / 电磁阀 / 指示灯</text>
+    <text x="440" y="352" font-size="13" text-anchor="middle" fill="#7a7a7a">X/Y 编号为八进制（X0–X7、X10–X17…）；程序下载须在 STOP 模式下进行</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" role="img">
+  <g fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="100" y1="380" x2="810" y2="380"/>
+    <polygon points="810,380 798,375 798,385" fill="#333" stroke="none"/>
+    <line x1="100" y1="380" x2="100" y2="50"/>
+    <polygon points="100,50 95,62 105,62" fill="#333" stroke="none"/>
+    <rect x="100" y="310" width="710" height="70" fill="#ebebeb" stroke="none"/>
+    <line x1="100" y1="310" x2="810" y2="310" stroke="#7a7a7a" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <path d="M 180 130 C 240 165, 290 200, 320 220" stroke-dasharray="6 4"/>
+    <line x1="320" y1="220" x2="320" y2="330"/>
+    <path d="M 180 150 C 260 180, 350 210, 420 230"/>
+    <line x1="420" y1="230" x2="420" y2="330" stroke-width="2.5"/>
+    <path d="M 180 170 C 280 195, 420 220, 560 240" stroke-dasharray="2 3"/>
+    <line x1="560" y1="240" x2="560" y2="330" stroke-dasharray="2 3"/>
+    <line x1="180" y1="375" x2="180" y2="385"/>
+    <line x1="260" y1="375" x2="260" y2="385"/>
+    <line x1="320" y1="375" x2="320" y2="385"/>
+    <line x1="420" y1="375" x2="420" y2="385"/>
+    <line x1="560" y1="375" x2="560" y2="385"/>
+    <line x1="720" y1="375" x2="720" y2="385"/>
+    <line x1="95" y1="130" x2="105" y2="130" stroke-width="1.4"/>
+    <line x1="95" y1="200" x2="105" y2="200" stroke-width="1.4"/>
+    <line x1="95" y1="270" x2="105" y2="270" stroke-width="1.4"/>
+    <line x1="95" y1="330" x2="105" y2="330" stroke-width="1.4"/>
+    <line x1="640" y1="105" x2="680" y2="105" stroke-dasharray="6 4"/>
+    <line x1="640" y1="125" x2="680" y2="125" stroke-width="2.5"/>
+    <line x1="640" y1="145" x2="680" y2="145" stroke-dasharray="2 3"/>
+  </g>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <text x="440" y="32" font-size="16" text-anchor="middle" fill="#333" font-weight="bold">微型断路器脱扣曲线（时间 — 电流特性，示意）</text>
+    <text x="830" y="372" font-size="13" fill="#333">I / In</text>
+    <text x="60" y="60" font-size="13" fill="#333">t</text>
+    <text x="180" y="404" font-size="12" text-anchor="middle" fill="#333">1</text>
+    <text x="260" y="404" font-size="12" text-anchor="middle" fill="#333">2</text>
+    <text x="320" y="404" font-size="12" text-anchor="middle" fill="#333">3</text>
+    <text x="420" y="404" font-size="12" text-anchor="middle" fill="#333">5</text>
+    <text x="560" y="404" font-size="12" text-anchor="middle" fill="#333">10</text>
+    <text x="720" y="404" font-size="12" text-anchor="middle" fill="#333">20</text>
+    <text x="830" y="425" font-size="12" fill="#7a7a7a">电流倍数（对数）</text>
+    <text x="88" y="135" font-size="11" text-anchor="end" fill="#7a7a7a">1h</text>
+    <text x="88" y="205" font-size="11" text-anchor="end" fill="#7a7a7a">100s</text>
+    <text x="88" y="275" font-size="11" text-anchor="end" fill="#7a7a7a">10s</text>
+    <text x="88" y="335" font-size="11" text-anchor="end" fill="#7a7a7a">0.1s</text>
+    <text x="200" y="345" font-size="13" fill="#333" font-weight="bold">过载区：热脱扣（双金属片），反时限——电流越大跳得越快</text>
+    <text x="120" y="300" font-size="13" fill="#333" font-weight="bold">瞬时脱扣区：电磁脱扣，&lt;0.1s 跳闸</text>
+    <text x="690" y="110" font-size="13" fill="#333">B 型：3–5 In</text>
+    <text x="690" y="130" font-size="13" fill="#333" font-weight="bold">C 型：5–10 In</text>
+    <text x="690" y="150" font-size="13" fill="#333">D 型：10–20 In</text>
+    <text x="440" y="455" font-size="13" text-anchor="middle" fill="#7a7a7a">同倍数下 B 型最先跳、D 型最后跳；曲线在瞬时区越靠左，允许的冲击电流越小</text>
+  </g>
+</svg>

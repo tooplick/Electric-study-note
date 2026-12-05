@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" role="img">
+  <g fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="440" y1="60" x2="440" y2="360" stroke="#7a7a7a" stroke-width="1.2" stroke-dasharray="4 8"/>
+    <rect x="80" y="90" width="120" height="50" rx="8" fill="#f2f2f2"/>
+    <path d="M 196 103 a 12 12 0 0 1 0 24"/>
+    <path d="M 204 99 a 17 17 0 0 1 0 32"/>
+    <path d="M 212 95 a 22 22 0 0 1 0 40"/>
+    <line x1="226" y1="115" x2="292" y2="115" stroke-dasharray="5 5" stroke="#7a7a7a"/>
+    <polygon points="300,115 288,110 288,120" fill="#7a7a7a" stroke="none"/>
+    <rect x="300" y="80" width="44" height="70" fill="#d9d9d9"/>
+    <circle cx="322" cy="103" r="6" stroke-width="1.4"/>
+    <circle cx="322" cy="127" r="6" stroke-width="1.4"/>
+    <line x1="200" y1="170" x2="300" y2="170" stroke-width="1.4"/>
+    <line x1="200" y1="164" x2="200" y2="176" stroke-width="1.4"/>
+    <line x1="300" y1="164" x2="300" y2="176" stroke-width="1.4"/>
+    <rect x="560" y="70" width="20" height="110" fill="#d9d9d9"/>
+    <rect x="490" y="92" width="88" height="46" rx="6" fill="#f2f2f2"/>
+    <rect x="560" y="92" width="18" height="46" fill="#e0e0e0" stroke="none"/>
+    <line x1="560" y1="92" x2="578" y2="92"/>
+    <line x1="560" y1="138" x2="578" y2="138"/>
+    <rect x="530" y="52" width="90" height="104" stroke-dasharray="4 5" stroke="#7a7a7a" stroke-width="1.2"/>
+    <rect x="560" y="220" width="20" height="110" fill="#d9d9d9"/>
+    <rect x="490" y="242" width="70" height="46" rx="6" fill="#f2f2f2"/>
+    <line x1="560" y1="242" x2="560" y2="288" stroke-width="2.5"/>
+  </g>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <text x="440" y="32" font-size="16" text-anchor="middle" fill="#333" font-weight="bold">电感式接近开关：检测原理与两种安装方式</text>
+    <text x="140" y="80" font-size="13" text-anchor="middle" fill="#333" font-weight="bold">左：检测原理</text>
+    <text x="140" y="165" font-size="12" text-anchor="middle" fill="#333">感应头线圈</text>
+    <text x="322" y="70" font-size="12" text-anchor="middle" fill="#333">金属目标</text>
+    <text x="250" y="163" font-size="12" text-anchor="middle" fill="#7a7a7a">S = 检测距离</text>
+    <text x="250" y="210" font-size="12" text-anchor="middle" fill="#7a7a7a">金属靠近 → 涡流消耗能量 → 振荡停振</text>
+    <text x="250" y="230" font-size="12" text-anchor="middle" fill="#7a7a7a">→ 输出触点动作（只能检测金属）</text>
+    <text x="650" y="60" font-size="13" text-anchor="middle" fill="#333" font-weight="bold">右：安装方式对比</text>
+    <text x="524" y="88" font-size="12" text-anchor="middle" fill="#333">非埋入式</text>
+    <text x="524" y="238" font-size="12" text-anchor="middle" fill="#333">埋入式</text>
+    <text x="524" y="305" font-size="12" text-anchor="middle" fill="#7a7a7a">感应面凸出金属板：距离长，头部周围须留空</text>
+    <text x="524" y="352" font-size="12" text-anchor="middle" fill="#7a7a7a">感应面与金属板齐平：距离短，可贴金属安装</text>
+    <text x="440" y="386" font-size="13" text-anchor="middle" fill="#7a7a7a">螺纹规格与额定检测距离大致对应：M8→2mm、M12→4mm、M18→8mm、M30→15mm（以手册为准）</text>
+  </g>
+</svg>
