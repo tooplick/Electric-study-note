@@ -9,5 +9,5 @@ bookCollapseSection: false
 
 - [电机](/docs/electromech/motor/)：三相异步电机的接法、转向与过载保护。
 - [气动基础](/docs/electromech/pneumatics/)：气源处理、电磁阀、气缸与磁性开关。
-- [电磁阀](/docs/electromech/solenoid-valve/)：结构、孔位与图形符号读法，五种常用阀的阀芯动作与接线，文末以双缸往复回路作小结。
+- [电磁阀](/docs/electromech/solenoid-valve/)：结构、孔位与图形符号读法，五种常用阀的阀芯动作与接线，文末附双缸往复、双缸真空搬运两道拓展题。
 - [传感器](/docs/electromech/sensor/)：接近、光电、磁性开关等，以及 NPN/PNP 接线要点。
