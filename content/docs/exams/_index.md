@@ -1,7 +1,7 @@
 ---
 title: "题库"
 weight: 50
-bookCollapseSection: true
+bookCollapseSection: false
 ---
 
 自动化电工基础理论测试的题目与答案，按知识分类整理。每道题都以题目本身作小节标题，不写题号；答案以原答案为准，原答案写作“略”或缺失的，标为**补充**，即整理时按标准内容补写，复习时请与教材核对。
