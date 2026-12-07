@@ -140,7 +140,7 @@ draft: false
 
 ![双缸往复原理图](/images/double-cylinder.webp "双缸往复原理图")
 
-> 原图 PDF：[双缸往复.pdf](/pdf/double-cylinder.pdf)
+> 原图 PDF：[double-cylinder.pdf](/pdf/double-cylinder.pdf)
 
 ## 九、拓展题：双缸真空搬运
 
@@ -150,4 +150,4 @@ draft: false
 
 ![拓展一参考原理图](/images/vacuum-transfer.webp "拓展一：双缸真空搬运参考原理图")
 
-> 原图 PDF：[拓展1.pdf](/pdf/vacuum-transfer.pdf)
+> 原图 PDF：[vacuum-transfer.pdf](/pdf/vacuum-transfer.pdf)
