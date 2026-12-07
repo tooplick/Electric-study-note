@@ -14,8 +14,8 @@ cd Electric-study-note
 ### 环境要求
 
 | 依赖 | 版本 |
-|------|------|------|
-| Hugo | extended **0.163.3** |
+|------|------|
+| Hugo | extended **0.163.3** | 
 | Git | 近期版本即可 |
 
 ### 预览
@@ -41,8 +41,31 @@ chrome --headless=new --window-size=1400,3000 --screenshot=page.png http://local
 
 删过图片的话，再 `grep` 一遍确认没有残留引用。
 
-> 本地需 Hugo **extended** 版本 0.163.3，与 `wrangler.toml` 中的 `HUGO_VERSION` 保持一致；升级要两边一起改。
+## 部署
 
+本站部署在 Cloudflare Pages，配置见 [`wrangler.toml`](./wrangler.toml)。
+
+### Cloudflare Pages 自动部署
+
+在 Cloudflare Pages 中连接 GitHub 仓库，并设置：
+
+| 配置项 | 值 |
+|------|------|
+| 构建命令 | `hugo --gc --minify` |
+| 输出目录 | `public` |
+| Hugo 版本 | `0.163.3` |
+
+推送到生产分支后，Cloudflare Pages 会自动构建并发布。
+
+### Wrangler 手动部署
+
+先完成 Cloudflare 登录，再构建并发布 `public/`：
+
+```bash
+npx wrangler login
+hugo --gc --minify
+npx wrangler pages deploy public --project-name studynote
+```
 
 ## 贡献指南
 
