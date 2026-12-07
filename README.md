@@ -74,7 +74,7 @@ npx wrangler pages deploy public --project-name studynote
 - 中文全角标点；术语用「」标注，如「左开右闭」；关键结论加粗。
 - 标题层级照现有序号写法：`## 一、结构与触点`、`### 1. 两线制`。
 - 对比、参数、接线对应关系用 Markdown 表格；操作步骤用有序列表。
-- 电气图形优先用**教材原图截图**，统一放 `static/images/book/`，按内容命名（如 `relay-symbols.jpg`）；手绘 SVG 只在教材没有对应图时使用。
+- 电气图形优先用**教材原图截图**，统一放 `static/images/book/`，按内容命名（如 `relay-symbols.webp`）；**位图一律用 webp**，不要 png / jpg。手绘 SVG 只在教材没有对应图时使用。
 - 写法固定为 `![图的说明](/images/... "标题")`，说明里写清教材图号。
 - 图还没备好时，在原位置留提示：`> 图片待补充：教材图 12-32 热过载继电器图形符号（…）。`
 - 交叉链接用站内绝对路径，不带 `.md`：`[继电器](/docs/components/relay/)`。

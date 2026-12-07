@@ -48,7 +48,8 @@ hugo --gc --minify            # 构建到 public/，提交前必须能通过
 
 **图片**
 
-- 电气图形优先用**教材原图截图**，统一放 `static/images/book/`，按内容命名（`relay-symbols.jpg`、`thermal-nameplate.jpg`）；手绘 SVG 只在教材没有对应图时使用，例如 `/images/relay/time-relay-timing.svg`。
+- 电气图形优先用**教材原图截图**，统一放 `static/images/book/`，按内容命名（`relay-symbols.webp`、`thermal-nameplate.webp`）；手绘 SVG 只在教材没有对应图时使用，例如 `/images/relay/time-relay-timing.svg`。
+- **位图一律用 webp**，不要 png / jpg；PDF 原图先渲染成位图再转 webp（`static/pdf/` 留原图 PDF），大图转完抽查一次画质。
 - 写法固定为 `![图的说明](/images/... "标题")`，说明里写清教材图号（如「图 12-13 接触器图形符号」）。
 - 图还没备好时，在原位置留 `> 图片待补充：教材图 12-32 热过载继电器图形符号（…）。`，正文里不要用「上图/下图中」指代尚不存在的图。
 - 手绘 SVG 要对称、间距均匀、线条统一；教材怎么画就怎么画，不自行发挥。
