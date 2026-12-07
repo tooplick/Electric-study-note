@@ -148,6 +148,6 @@ draft: false
 
 参考答案原理图（左侧为 24V 继电器控制线路，右侧为气动回路）：
 
-![拓展一参考原理图](/images/tuozhan-1.webp "拓展一：双缸真空搬运参考原理图")
+![拓展一参考原理图](/images/vacuum-transfer.webp "拓展一：双缸真空搬运参考原理图")
 
-> 原图 PDF：[拓展1.pdf](/pdf/tuozhan-1.pdf)
+> 原图 PDF：[拓展1.pdf](/pdf/vacuum-transfer.pdf)
